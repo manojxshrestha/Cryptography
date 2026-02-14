@@ -390,7 +390,7 @@ codext --list
 
 **Common Exotic Encodings:**
 | Encoding | Characteristics | Use Case |
-|----------|-----------------|----------|
+|----------|----------------|----------|
 | Base91 | Uses 91 chars (more compact than base64) | CTF challenges |
 | Base58 | No 0OIl chars (Bitcoin addresses) | Cryptocurrency CTFs |
 | Base65536 | Uses Unicode chars | Steganography |
